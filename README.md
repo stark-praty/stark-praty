@@ -22,7 +22,20 @@
 
 ---
 
-## What I build
+## $ whoami
+
+```text
+pratyush@github:~$ whoami
+NAME     Pratyush Garg
+ROLE     Founder | Software Engineer | AI Builder
+COMPANY  PSYNOVA Digital
+FOCUS    AI/ML | Full-Stack | Data | Cloud | Automation
+STATUS   ONLINE - Building intelligent systems
+```
+
+I build software that connects AI, data and business operations, with a focus on practical automation, application engineering and reliable integrations.
+
+## $ cat expertise.md
 
 <table>
   <tr>
@@ -47,7 +60,27 @@
   </tr>
 </table>
 
-## Core technologies
+## $ ls featured-projects/
+
+### [Reviewer](https://github.com/stark-praty/Reviewer)
+
+Product discovery and review aggregation across movies, mobile phones and Android applications. Combines Python web crawling, Selenium browser automation, data cleaning and a Node.js web application.
+
+| Movies & TV series | Mobile phones | Android apps |
+| :---: | :---: | :---: |
+| 700,000 | 10,000 | 20,000 |
+
+**Stack:** Python · Selenium · Node.js · HTML/CSS · JavaScript · Firebase
+
+<sub>Dataset sizes reported in the project README.</sub>
+
+<div align="center">
+<img src="https://www.gitskins.com/api/section/projects?username=stark-praty&theme=aurora" alt="Additional GitHub projects" width="100%" />
+</div>
+
+[Explore all repositories](https://github.com/stark-praty?tab=repositories)
+
+## $ cat core-stack.md
 
 <div align="center">
 
@@ -59,7 +92,7 @@
 
 </div>
 
-## Full technology stack
+## $ cat tech-stack.md
 
 | Area | Technologies & tools |
 | :--- | :--- |
@@ -71,7 +104,7 @@
 | **Cloud & DevOps** | Azure · AWS · Docker · Linux · Nginx · PM2 · Git / GitHub |
 | **Engineering & Automation** | API integrations · Workflow automation · Postman · CI/CD |
 
-## Background & credentials
+## $ cat credentials.md
 
 <table>
   <tr>
@@ -100,13 +133,7 @@
   </tr>
 </table>
 
-## Selected work
-
-<div align="center">
-<img src="https://www.gitskins.com/api/section/projects?username=stark-praty&theme=aurora" alt="Selected projects" width="100%" />
-</div>
-
-## GitHub activity
+## $ git log --activity
 
 <div align="center">
 <img src="https://www.gitskins.com/api/section/stats?username=stark-praty&theme=aurora" alt="GitHub statistics" width="100%" />
