@@ -1,146 +1,115 @@
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/hero?username=stark-praty&theme=aurora&style=aura" alt="GitSkins Aurora profile hero" width="100%" />
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · stark-praty</sub></p>
+<h1>Stark007</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-<img src="https://github.com/stark-praty.png" width="150" alt="Pratyush Garg GitHub profile photo" />
-
-**FOUNDER · SOFTWARE ENGINEER · AI BUILDER**
-
-*Python · AI / ML · Full-Stack · Data · Cloud · Automation*
-
+<p><a href="https://github.com/stark-praty">GitHub</a> &nbsp;·&nbsp; <a href="https://stark-praty.github.io/portfolio/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/30741464?u=9c3f3425ce4be40610e4349e676f0ed9b83b2771&amp;v=4" width="180" alt="Stark007 GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
-<div align="center">
+<h2>What teams can evaluate quickly</h2>
 
-<a href="https://www.linkedin.com/in/pratyushgarg7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://stark-praty.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-6C4CE3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/stark-praty"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.hackerrank.com/profile/Partyush007"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-<a href="mailto:pratyush.garg47@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-
-</div>
-
----
-
-## $ whoami
-
-```text
-pratyush@github:~$ whoami
-NAME     Pratyush Garg
-ROLE     Founder | Software Engineer | AI Builder
-COMPANY  PSYNOVA Digital
-FOCUS    AI/ML | Full-Stack | Data | Cloud | Automation
-STATUS   ONLINE - Building intelligent systems
-```
-
-I build software that connects AI, data and business operations, with a focus on practical automation, application engineering and reliable integrations.
-
-## $ cat expertise.md
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 AI &amp; Machine Learning</h3>
-      Applied machine learning, intelligent workflows, LLM-powered features, and Python-based AI systems.
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ Full-Stack Engineering</h3>
-      End-to-end applications, backend architecture, APIs, integrations, and reliable product experiences.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Data &amp; Engineering</h3>
-      Data processing, analytics, pipelines, and turning operational data into useful decisions.
-    </td>
-    <td width="50%" valign="top">
-      <h3>☁️ Cloud &amp; Automation</h3>
-      Azure-based solutions, deployment, workflow automation, and scalable application infrastructure.
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>80 contributions · 7 active days</p></td>
+</tr>
 </table>
 
-## $ ls featured-projects/
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-### [Reviewer](https://github.com/stark-praty/Reviewer)
+<h2>Proof at a glance</h2>
 
-Product discovery and review aggregation across movies, mobile phones and Android applications. Combines Python web crawling, Selenium browser automation, data cleaning and a Node.js web application.
-
-| Movies & TV series | Mobile phones | Android apps |
-| :---: | :---: | :---: |
-| 700,000 | 10,000 | 20,000 |
-
-**Stack:** Python · Selenium · Node.js · HTML/CSS · JavaScript · Firebase
-
-<sub>Dataset sizes reported in the project README.</sub>
-
-<div align="center">
-<img src="https://www.gitskins.com/api/section/projects?username=stark-praty&theme=aurora" alt="Additional GitHub projects" width="100%" />
-</div>
-
-[Explore all repositories](https://github.com/stark-praty?tab=repositories)
-
-## $ cat core-stack.md
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,dotnet,react,postgres,azure,docker&perline=6" alt="Core technologies: Python, .NET, React, PostgreSQL, Azure and Docker" />
-
-<br/>
-
-<img src="https://www.gitskins.com/api/section/stack?username=stark-praty&theme=aurora" alt="GitHub language and technology stack visualization" width="100%" />
-
-</div>
-
-## $ cat tech-stack.md
-
-| Area | Technologies & tools |
-| :--- | :--- |
-| **Languages** | Python · C# · JavaScript · TypeScript · SQL |
-| **AI / ML & Data** | Machine Learning · LLM workflows · Pandas · NumPy · Jupyter · Power BI |
-| **Backend & APIs** | .NET / ASP.NET Core · FastAPI · Node.js · REST APIs |
-| **Frontend** | React · Next.js · Streamlit · Gradio |
-| **Databases & Data Platforms** | PostgreSQL · Supabase · Prisma · TallyPrime integrations |
-| **Cloud & DevOps** | Azure · AWS · Docker · Linux · Nginx · PM2 · Git / GitHub |
-| **Engineering & Automation** | API integrations · Workflow automation · Postman · CI/CD |
-
-## $ cat credentials.md
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🎓 MSc Advanced Computer Science</strong><br/>
-      University of Hertfordshire, United Kingdom<br/>
-      <sub>Distinction</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>☁️ Microsoft Certified: Azure Developer Associate</strong><br/>
-      Microsoft<br/>
-      <sub>Certification · AZ-204</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🐍 Python for Data Science</strong><br/>
-      GreyAtom<br/>
-      <sub>Data science training</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>🧠 Machine Learning Internship</strong><br/>
-      Smart Study Hub<br/>
-      <sub>Applied machine learning experience</sub>
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>80</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
 </table>
 
-## $ git log --activity
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=stark-praty"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=stark-praty&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30741464%3Fu%3D9c3f3425ce4be40610e4349e676f0ed9b83b2771%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=stark-praty&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30741464%3Fu%3D9c3f3425ce4be40610e4349e676f0ed9b83b2771%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Stark007 GitHub proof metrics" />
+</picture></a>
+</p>
 
-<div align="center">
-<img src="https://www.gitskins.com/api/section/stats?username=stark-praty&theme=aurora" alt="GitHub statistics" width="100%" />
+<h2>Selected work</h2>
 
-<img src="https://www.gitskins.com/api/section/heatmap?username=stark-praty&theme=aurora&style=snake" alt="Contribution activity" width="100%" />
-</div>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=stark-praty&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30741464%3Fu%3D9c3f3425ce4be40610e4349e676f0ed9b83b2771%26v%3D4&repos=stark-praty%2FHMR_ReactTraining%2Cstark-praty%2FReviewer%2Cstark-praty%2FMovei_Recommendation-Python%2Cstark-praty%2FReport_Summary_Generation&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=stark-praty&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30741464%3Fu%3D9c3f3425ce4be40610e4349e676f0ed9b83b2771%26v%3D4&repos=stark-praty%2FHMR_ReactTraining%2Cstark-praty%2FReviewer%2Cstark-praty%2FMovei_Recommendation-Python%2Cstark-praty%2FReport_Summary_Generation&v=recruiter-projects-1&mode=dark" width="100%" alt="Stark007 selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/stark-praty/HMR_ReactTraining">HMR_ReactTraining</a></h3>
+<p>A selected public project.</p>
+<p><sub>HTML · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/stark-praty/HMR_ReactTraining">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=stark-praty&style=for-the-badge&color=7c5cff&label=PROFILE+VISITS" alt="Profile visits" />
-</div>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/stark-praty/Reviewer">Reviewer</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/stark-praty/Movei_Recommendation-Python">Movei_Recommendation-Python</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/stark-praty/Report_Summary_Generation">Report_Summary_Generation</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=stark-praty&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30741464%3Fu%3D9c3f3425ce4be40610e4349e676f0ed9b83b2771%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=stark-praty&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30741464%3Fu%3D9c3f3425ce4be40610e4349e676f0ed9b83b2771%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Stark007 technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>36% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>22% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>14% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>13% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>9% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=stark-praty&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30741464%3Fu%3D9c3f3425ce4be40610e4349e676f0ed9b83b2771%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=stark-praty&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30741464%3Fu%3D9c3f3425ce4be40610e4349e676f0ed9b83b2771%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Stark007 contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/stark-praty">GitHub</a><br /><a href="https://stark-praty.github.io/portfolio/">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Stark007 · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=stark-praty">GitSkins</a></sub></p>
